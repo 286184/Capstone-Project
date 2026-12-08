@@ -1,0 +1,93 @@
+flowchart LR
+  A1["A1: Architecture, DR-2 design and KYC fast-l<br/>2.9 wks, float -0.0"]
+  H1["H1: Provision Mumbai hosting<br/>2.2 wks, float -0.0"]
+  B1["B1: DocuSense contract signed + complete TPR<br/>4.4 wks, float 0.5"]
+  B2["B2: TPRM-4 vendor onboarding (10-12 wks)<br/>12.0 wks, float 0.5"]
+  C1["C1: Build Verity core (Mumbai instance)<br/>11.8 wks, float -0.0"]
+  C2["C2: Evaluation on the FINAL model (incl. tra<br/>2.9 wks, float -0.0"]
+  D1["D1: DPO approval - Mumbai (Indian-entity dat<br/>2.9 wks, float 26.9"]
+  S1["S1: Security assessment: DocuSense + Verity <br/>4.3 wks, float 17.6"]
+  M1["M1: MRM independent validation - Mumbai (8-1<br/>10.0 wks, float -0.0"]
+  SH1["SH1: Shadow run - Mumbai (6 wks)<br/>6.0 wks, float 13.0"]
+  T1["T1: Analyst training - Mumbai (30 analysts)<br/>2.9 wks, float 19.0"]
+  G1["G1: CAB, sign-offs and Go/No-Go - Mumbai<br/>1.5 wks, float 9.0"]
+  H2["H2: Provision London hosting<br/>2.2 wks, float 14.4"]
+  L1["L1: London instance + UK/EU rules build<br/>7.4 wks, float 2.6"]
+  L2["L2: London evaluation (UK/EU) - QA from 1 Ju<br/>2.9 wks, float 2.6"]
+  LD["LD: DPO approval - London (UK/EU data, DR-2)<br/>4.4 wks, float 25.5"]
+  LM["LM: MRM addendum - London (3-6 wks)<br/>4.5 wks, float -0.0"]
+  LS["LS: Security check - London instance<br/>2.9 wks, float 11.6"]
+  LSH["LSH: Shadow run - London (6 wks)<br/>6.0 wks, float 5.6"]
+  LT["LT: Analyst training - London (44 analysts)<br/>4.4 wks, float 10.2"]
+  LG["LG: CAB, sign-offs and Go/No-Go - London<br/>1.5 wks, float 4.5"]
+  H3["H3: Provision US hosting<br/>2.2 wks, float 17.4"]
+  N1["N1: US instance + US rules build (Ben Walsh <br/>7.4 wks, float 5.6"]
+  N2["N2: New York evaluation (US)<br/>2.9 wks, float 5.6"]
+  ND["ND: DPO approval - New York (US data, DR-2)<br/>4.4 wks, float 25.5"]
+  NM["NM: MRM addendum - New York (3-6 wks)<br/>4.5 wks, float 0.0"]
+  NS["NS: Security check - US instance<br/>2.9 wks, float 11.6"]
+  NSH["NSH: Shadow run - New York (6 wks)<br/>6.0 wks, float 5.6"]
+  NT["NT: Analyst training - New York (37 analysts<br/>4.4 wks, float 10.2"]
+  NG["NG: CAB, sign-offs and Go/No-Go - New York<br/>1.5 wks, float 0.0"]
+  A1 --> H1
+  B1 --> B2
+  A1 --> C1
+  H1 --> C1
+  C1 --> C2
+  B2 --> C2
+  A1 --> D1
+  C1 --> S1
+  C2 --> M1
+  C2 --> SH1
+  D1 --> SH1
+  B2 --> SH1
+  C1 --> T1
+  M1 --> G1
+  S1 --> G1
+  SH1 --> G1
+  T1 --> G1
+  A1 --> H2
+  C1 --> L1
+  H2 --> L1
+  L1 --> L2
+  A1 --> LD
+  L2 --> LM
+  M1 --> LM
+  L1 --> LS
+  L2 --> LSH
+  LD --> LSH
+  L1 --> LT
+  LM --> LG
+  LS --> LG
+  LSH --> LG
+  LT --> LG
+  A1 --> H3
+  C1 --> N1
+  H3 --> N1
+  N1 --> N2
+  A1 --> ND
+  N2 --> NM
+  LM --> NM
+  N1 --> NS
+  N2 --> NSH
+  ND --> NSH
+  N1 --> NT
+  NM --> NG
+  NS --> NG
+  NSH --> NG
+  NT --> NG
+  linkStyle 0 stroke:#E03A2B,stroke-width:3px
+  linkStyle 3 stroke:#E03A2B,stroke-width:3px
+  linkStyle 4 stroke:#E03A2B,stroke-width:3px
+  linkStyle 8 stroke:#E03A2B,stroke-width:3px
+  linkStyle 23 stroke:#E03A2B,stroke-width:3px
+  linkStyle 38 stroke:#E03A2B,stroke-width:3px
+  linkStyle 43 stroke:#E03A2B,stroke-width:3px
+  style A1 fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style H1 fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style C1 fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style C2 fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style M1 fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style LM fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style NM fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
+  style NG fill:#FFC7CE,stroke:#E03A2B,stroke-width:2px
